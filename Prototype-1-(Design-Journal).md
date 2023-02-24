@@ -14,3 +14,4 @@ Should I add some type of stressor in order to pressure the player that is being
 
 
 # **Reflection on result of playtest:** What did you learn? If you were to continue working on the prototype, what changes would you make?
+I learnt that the game is mostly intuitive and the player can easily discern what needs to be done to win. Providing information such as the fact that the player has the ability to jump and sprint can be useful. I think if I were to continue, I would need to find a way to make the monster not as slow. Maybe when the player sprints, the monster's speed increases during that time or even adding a cool-off period so you can only sprint for a certain amount of time. I do not think adding a time constraint would make it better as the players are being chased and if they go too slow they will lose anyways. I think adding an audio component to the monster to show the player how close he is could be a nice touch as well. 
